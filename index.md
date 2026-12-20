@@ -26,15 +26,15 @@
 
 - VL2Decision: Typed Decision Models for Self-Improving Embodied Agents
   - **Jaehoon Kim**, Kwangwook Seo, Jeongeun Lee, Sunghwan Kim, Serin Kim, Dongha Lee
-  - Preprint, 2026
+  - BigComp 2027 (poster)
   - [paper](https://github.com/jaeh8nkim/vl2decision/blob/main/vl2decision.pdf)
 
 - Hindsight Compacts but Does Not Repair: Rethinking On-Policy Self-Distillation in Reasoning Models
   - **Jaehoon Kim**, Dongha Lee
-  - Preprint, 2026
+  - Preprint, arXiv:2605.06188
   - [paper](https://arxiv.org/abs/2605.06188) / [code](https://github.com/jaeh8nkim/hindsight)
 
 - In Their Own Words: Reasoning Traces Tailored for Small Models Make Them Better Reasoners
   - **Jaehoon Kim**, Kwangwook Seo, Dongha Lee
-  - Preprint, 2025
+  - ICLR 2027
   - [paper](https://arxiv.org/abs/2509.22230) / [code](https://github.com/jaeh8nkim/interleaved)
